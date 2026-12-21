@@ -55,3 +55,11 @@ normal `npx skills add` discovery and from `npx skills add ... --all`. A named
 `metadata.internal`; no environment variable is needed. `INSTALL_INTERNAL_SKILLS=1`
 opts internal skills into normal discovery and bulk installation. This does not
 change local agent discovery.
+
+## TikTok analysis
+
+The `tiktok-analyse` skill takes a TikTok link (or a local short video),
+downloads it with yt-dlp and measures cuts, zooms, colours, loudness and a
+word-level Whisper transcript (`scripts/analyse.py`), then writes a fixed-grid
+report plus a 1080×1920 HyperFrames template. Needs ffmpeg and
+`pip install yt-dlp faster-whisper opencv-python-headless numpy`.
